@@ -1,7 +1,11 @@
 import requests
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
 
 BASE_URL = "https://api.pokemonbattle.ru/v2"
-TRAINER_TOKEN = "f07ef424c5ef4e515e0af290c5138997"
+TRAINER_TOKEN = os.getenv("TRAINER_TOKEN")
 
 HEADERS = {
     "Content-Type": "application/json",
